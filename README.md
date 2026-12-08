@@ -1,2 +1,3 @@
 # UofC_MDSA
-Master ofr Data Science &amp; Analytics
+Master of Data Science &amp; Analytics 2026-2027
+
